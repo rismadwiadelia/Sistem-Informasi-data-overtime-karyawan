@@ -1,0 +1,136 @@
+:root {
+    font-size: 100%;
+    font-size: 16px;
+    line-height: 1.5;
+    --primary-blue: #233975;
+}
+body {
+    padding: 0;
+    margin: 0;
+    font-family: "montserrat", sans-serif;
+    font-weight: 500;
+}
+h2 {
+    font-size: 1.5 rem;
+    font-weight: 400;
+}
+a {
+    text-decoration: none;
+    color: var(--primary-blue);
+}
+a:hover {
+    text-decoration: underline;
+}
+.split-screen {
+    display: flex;
+    flex-direction: column;
+}
+.left {
+    height: 0%;
+}
+.left,
+.right {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.left {
+    background: linear-gradient(
+            rgba(0.9, 0.1, 0.2, 0.1),
+            rgba(0.5, 0.5, 0.5, 0.9)
+        ),
+        url("../image/login.jpg");
+    background-size: cover;
+}
+.left .copy {
+    color: white;
+    height: 0;
+    text-align: center;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+.left p {
+    font-weight: 800;
+}
+.right .copy {
+    color: black;
+    text-align: center;
+}
+.right .copy p {
+    margin: 1.5em 0;
+    font-size: 0.875rem;
+}
+.right form {
+    box-sizing: border-box;
+    width: 328px;
+}
+form input[type="text"],
+form input[type="password"] {
+    display: block;
+    width: 100%;
+    box-sizing: border-box;
+    border-radius: 8px;
+    border: 1px solid #c4c4c4;
+    padding: 1em;
+    margin-bottom: 1.25rem;
+    font-size: 0.875rem;
+}
+label {
+    display: block;
+    margin-bottom: 0.5rem;
+    font-size: 0.75rem;
+}
+.input-container .password {
+    position: absolute;
+    top: 42px;
+    right: 16px;
+}
+.login-btn {
+    display: block;
+    width: 100%;
+    background: var(--primary-blue);
+    color: white;
+    font-weight: 700;
+    border: none;
+    padding: 1rem;
+    border-radius: 8px;
+    font-size: 0.75rem;
+    letter-spacing: 0.5px;
+}
+.login-btn:hover {
+    background: #2c4893;
+    cursor: pointer;
+}
+@media screen and (min-width: 900px) {
+    .split-screen {
+        flex-direction: row;
+        height: 100vh;
+    }
+    .left,
+    .right {
+        display: flex;
+        width: 50%;
+        height: auto;
+    }
+}
+/* Pastikan posisi ikon mata sejajar dengan input */
+.toggle-password {
+    position: absolute;
+    right: 12px; /* jarak dari sisi kanan input */
+    top: 70%; /* sesuaikan agar sejajar vertikal */
+    transform: translateY(-50%);
+    cursor: pointer;
+    color: #1d3570; /* warna biru gelap biar senada dengan tombol Login */
+    font-size: 16px;
+}
+
+.toggle-password:hover {
+    color: #0f214e; /* sedikit lebih gelap saat hover */
+}
+
+/* Tambahan opsional: jaga agar input rapi */
+.input-container.password input {
+    width: 100%;
+    box-sizing: border-box;
+    padding-right: 40px; /* ruang untuk ikon */
+}
